@@ -79,14 +79,6 @@
         ],
         "transcript": "How do big data systems handle massive datasets efficiently and  reliably? The secret often lies in something called an RDD.  Big Data processing needs fault tolerance and parallelization.  Traditional data structures struggle with this at scale.  An RDD, or Resilient Distributed Dataset, is a fundamental  data structure in frameworks like Apache Spark. Resilient means  it can rebuild lost partitions using its lineage. Distributed  means it's spread across many machines for parallel processing.  And Dataset refers to an immutable collection of elements.  Imagine filtering a huge log file. An RDD lets  you define transformations like 'map' or 'filter' on your  data, which are then executed lazily and in parallel.  RDDs are key to scalable, fault-tolerant Big Data  processing, enabling efficient parallel computation across clusters."
     },
-    "Push Down Automata": {
-        "video_path_parts": [
-            "generated_push_down_automata",
-            "480p15",
-            "PushDownAutomata.mp4"
-        ],
-        "transcript": "How do computers understand programming languages? The magic behind  parsing complex syntax often involves a powerful theoretical machine  called a Push Down Automaton, or PDA.  Remember Finite Automata? They recognize regular languages. But for  more complex patterns, like matching parentheses, we need memory.  PDAs add a stack for this very purpose.  A Push Down Automaton combines a finite automaton with an unbounded stack.  It operates by reading an input symbol, considering its current state, and  the top of its stack. Based on these, it transitions to a  new state and modifies the stack, either by pushing or popping symbols.  Consider checking well-formed parentheses. An opening parenthesis is pushed onto  the stack. A closing one causes a pop, *if* the  stack top is an opening parenthesis. If the stack is  empty at the end, the string is valid.  PDAs are essential for recognizing context-free languages, providing the  memory needed to parse structured data. They are fundamental  to compilers and understanding programming language grammars."
-    },
     "dinosuar running in road": {
         "video_path_parts": [
             "generated_dinosuar_running_in_road",
@@ -102,5 +94,69 @@
             "TuringMachineForSubtraction.mp4"
         ],
         "transcript": "Ever wondered if a simple theoretical machine can  perform complex arithmetic? Today, we explore how a  Turing machine tackles subtraction, a fundamental operation.  A Turing machine works on an infinite tape with symbols,  using a head that reads, writes, and moves based on  its internal state. For subtraction, we'll represent numbers in unary  format, like three ones for the number three.  To subtract 'N' from 'M', we initially set up the tape with 'M'  ones, a separator, then 'N' ones. The machine then systematically 'crosses out' one  '1' from the minuend 'M' for every '1' in the subtrahend 'N'.  Let's visualize 5 minus 3. We have five ones, a separator, and  three ones. The machine would repeatedly mark a '1' from the first  group and a '1' from the second group until the second group  is depleted. The remaining ones are our answer: two.  This shows how even complex tasks like subtraction can  be reduced to basic symbolic manipulations, demonstrating the immense  power and universality of a Turing machine."
+    },
+    "hdfs": {
+        "video_path_parts": [
+            "generated_hdfs",
+            "480p15",
+            "Hdfs.mp4"
+        ],
+        "transcript": "Ever wondered how giant companies like Google or Facebook  store and process truly massive amounts of data efficiently?  The secret often lies in distributed file systems. Today,  we unravel HDFS: the backbone of big data.  Traditional file systems struggle with petabytes of data. HDFS addresses  this by splitting large files into smaller blocks and distributing  them across many commodity machines, not just one.  HDFS architecture has two main components: a single NameNode, which  manages the file system metadata like directory structure and file  locations, and multiple DataNodes, which actually store the data blocks.  Crucially, HDFS replicates each data block multiple times,  typically three, across different DataNodes. This ensures high  availability and fault tolerance: if one machine fails,  your data is still safe and accessible.  In essence, HDFS provides robust, scalable storage for enormous  datasets by distributing files and replicating blocks. It's fundamental  for big data processing, powering modern analytics."
+    },
+    "Push Down Automata": {
+        "video_path_parts": [
+            "generated_push_down_automata",
+            "480p15",
+            "PushDownAutomata.mp4"
+        ],
+        "transcript": "How do computers understand programming languages? It's not  magic, but formal models like Pushdown Automata, crucial  for parsing context-free languages, are behind it.  Before PDAs, Finite Automata recognized regular languages. But  they lack memory for patterns like nested parentheses.  That's where a stack comes in.  A Pushdown Automaton is a finite automaton augmented with a stack. It  transitions based on the current state, input symbol, and the top of  its stack. It can push, pop, or do nothing with the stack.  Consider checking if parentheses are balanced, like '(()())'. A PDA pushes  an open parenthesis, then pops it when a close one is  seen. If the stack is empty at the end, it's balanced.  In essence, PDAs combine finite control with a powerful stack  memory, enabling them to recognize context-free languages, vital for compilers  and parsers. They truly extend the power of computation."
+    },
+    "SHA 256": {
+        "video_path_parts": [
+            "generated_sha_256",
+            "480p15",
+            "Sha256.mp4"
+        ],
+        "transcript": "Ever wondered how digital data stays secure? Meet SHA-256,  a cryptographic hash function, vital for modern cybersecurity.  It takes any input and generates a fixed-size, unique digital  fingerprint. It's deterministic and one-way, meaning impossible to reverse.  SHA-256 produces a 256-bit hash, a 64-character hexadecimal string. Even  a tiny input change creates a vastly different output.  This 'avalanche effect' and 'collision resistance' make it incredibly secure.  Used for file integrity checks and secure password storage.  SHA-256: a robust, unforgeable digital fingerprint, crucial  for trust in our secure digital world."
+    },
+    "ROT 13 encryption\n": {
+        "video_path_parts": [
+            "generated_rot_13_encryption",
+            "480p15",
+            "Rot13Encryption.mp4"
+        ],
+        "transcript": "Ever needed to hide a message quickly, but not securely? Today,  we'll explore ROT13 encryption, a classic example of a simple substitution  cipher. It's used for obscuring spoilers or puzzles, not true security.  At its heart, ROT13 is a Caesar cipher, where each letter is replaced  by another a fixed number of positions down the alphabet. Our standard English  alphabet, with its 26 letters, is the basis for this shift.  ROT13 specifically means 'rotate by 13 places'. 'A' shifts 13 spots  to become 'N'. This means the first half of the alphabet  maps to the second half, and vice-versa. Observe how 'A' maps  to 'N', and 'N' maps back to 'A'.  The number 13 is special because it's exactly half of  26. This means applying ROT13 twice perfectly reverses the process.  It's its own inverse, making encoding and decoding identical!  Let's encrypt 'HELLO'. Each letter shifts 13 positions. 'H' becomes 'U',  'E' becomes 'R', 'L' becomes 'Y'. And for 'O', it wraps  around to become 'B'. So, 'HELLO' transforms into 'URYYB'.  In summary, ROT13 is a simple substitution cipher that  shifts letters by 13 positions within the alphabet, wrapping  around when needed. It's its own inverse, making it  a fun, reversible, and symmetrical tool for light obfuscation,  and a great introduction to cryptographic principles!"
+    },
+    "tenses in english grammar": {
+        "video_path_parts": [
+            "generated_tenses_in_english_grammar",
+            "480p15",
+            "TensesInEnglishGrammar.mp4"
+        ],
+        "transcript": "Ever wondered how we convey when an action happens  in English? Tenses are the secret! They are crucial  for clear communication, connecting verbs to time.  At their core, tenses combine an action, or verb, with  a specific time. Think of 'I run' for now, versus  'I ran' for the past. It's about when.  English uses three main time frames: Past, Present, and  Future. Each can have simple, continuous, perfect, or perfect  continuous aspects. This gives us twelve fundamental tenses.  Let's see: 'I play' is simple present. 'I played' uses  the simple past. And 'I am playing' is present continuous,  showing ongoing action. The verb changes to reflect time.  So, tenses are powerful tools, precisely mapping actions to time.  Master them, and you master effective storytelling in English!"
+    },
+    "black hole": {
+        "video_path_parts": [
+            "generated_black_hole",
+            "480p15",
+            "BlackHole.mp4"
+        ],
+        "transcript": "What if gravity became so extreme that nothing, not  even light, could escape? This is the fascinating concept  behind a black hole, a true cosmic enigma.  At its heart, it's about gravity and escape velocity. If enough  mass is packed into a small enough region, the speed required  to escape its pull exceeds the speed of light.  This boundary of no return is called the event horizon. It's  not a physical surface, but the point where escape is impossible.  Beyond it lies the singularity, an infinitely dense point.  Black holes dramatically warp spacetime, bending light from  distant stars, a phenomenon called gravitational lensing. They  come in sizes from stellar to supermassive.  So, a black hole is defined by its  event horizon and singularity, a region where gravity  reigns supreme, challenging our understanding of physics."
+    },
+    "articles in grammar": {
+        "video_path_parts": [
+            "generated_articles_in_grammar",
+            "480p15",
+            "ArticlesInGrammar.mp4"
+        ],
+        "transcript": "Why do we say 'a cat' but 'the sun'?  Small words, huge impact! Today, we'll uncover the simple  yet crucial role of articles in English grammar.  Articles are a type of determiner, words that introduce a  noun. They tell us if the noun is specific or  general. Think of them as tiny guides for clarity.  There are two main types. Indefinite articles, 'a' and 'an', refer  to non-specific nouns. We use 'a' before consonant sounds, and 'an'  before vowel sounds. For example, 'a dog', 'an apple'.  Then we have the definite article, 'the'. It refers  to a specific noun, something already known or unique.  Consider this: 'I saw a cat.' Any cat. But, 'I saw the  cat I told you about.' A specific cat. Articles provide vital context.  In short, 'a' and 'an' for general,  'the' for specific. Mastering these small words  significantly improves your English precision and clarity."
+    },
+    "DFA": {
+        "video_path_parts": [
+            "generated_dfa",
+            "480p15",
+            "Dfa.mp4"
+        ],
+        "transcript": "Ever wondered how computers recognize patterns, like valid email addresses  or simple commands? Meet the Deterministic Finite Automaton, or DFA  \u2013 a fundamental model for pattern recognition in computer science.  DFAs consist of states, which represent a machine's memory, and  transitions, which dictate how the machine moves between states based  on an input symbol from an alphabet. There's also a  designated start state and one or more accept states.  Formally, a DFA is a 5-tuple: Q, a set of states;  Sigma, the input alphabet; Delta, the transition function; q-naught, the start  state; and F, the set of accept states. It's 'deterministic' because  for any state and input, there's only one next state.  Let's trace a DFA that accepts strings ending with '0'. Starting at q0, if we  see a '1', we stay at q0. If we see a '0', we move to  q1, our accept state. Any further '0's keep us at q1, but a '1' moves  us back to q0. The string is accepted if we end in q1.  DFAs are powerful yet simple models, crucial for understanding  compilers, text processing, and formal language theory. They show  how simple rules can recognize complex patterns."
     }
 }

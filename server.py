@@ -28,7 +28,6 @@ def snake_to_title(snake_case_string):
     """Converts a snake_case string to Title Case."""
     return " ".join(word.capitalize() for word in snake_case_string.split('_'))
 
-# --- NEW: API Endpoint to List Existing Videos ---
 @app.route('/send-to-zapier', methods=['POST'])
 def send_to_zapier():
     data = request.json
@@ -50,6 +49,7 @@ def send_to_zapier():
         # Return an error message if Zapier failed to process the data
         return jsonify({"message": "Failed to send data to Zapier", "error": zapier_response.text}), 500
 
+# --- NEW: API Endpoint to List Existing Videos ---
 @app.route('/api/list-videos', methods=['GET'])
 def list_videos():
     """
